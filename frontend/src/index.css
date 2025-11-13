@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: only light;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f0e5cf;
+  color: #1c2a1c;
+}
+
+.texture-bg {
+  background: radial-gradient(
+      circle at top left,
+      rgba(79, 119, 45, 0.25),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(176, 137, 104, 0.2),
+      transparent 40%
+    ),
+    #f0e5cf;
+}
+
+.card-glow {
+  box-shadow: 0 18px 38px rgba(79, 119, 45, 0.25);
+}
+
+.section-heading {
+  @apply font-display text-3xl md:text-4xl text-ayurveda-forest mb-6;
+}
+
+.leaf-divider {
+  position: relative;
+  display: inline-block;
+  padding: 0 1.5rem;
+  color: #4f772d;
+}
+
+.leaf-divider::before,
+.leaf-divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 1.5rem;
+  height: 1px;
+  background-color: currentColor;
+}
+
+.leaf-divider::before {
+  right: 100%;
+  margin-right: 0.75rem;
+}
+
+.leaf-divider::after {
+  left: 100%;
+  margin-left: 0.75rem;
+}
